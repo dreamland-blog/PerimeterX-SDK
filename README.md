@@ -137,7 +137,7 @@ function calculateAppcPX257(appc, px320_bArr = PX320_BYTES) {
     output.PX257 = String(finalResult);
     
     return output;
-}
+};
 ```
 
 
